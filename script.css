@@ -1,0 +1,20 @@
+body {
+    background-color: antiquewhite;
+}
+
+#All_details{
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: white;
+    border: 2px solid black;
+    
+}
+
+#heading {
+    align-items: center;
+}
+
+
